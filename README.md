@@ -44,12 +44,12 @@ External skills are vendored at pinned upstream revisions. Each folder includes 
 | [leaving-pr-comments](skills/external/leaving-pr-comments/SKILL.md) | Format attributed GitHub review comments. | External, Theo Browne / t3dotgg | [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af/skills/leaving-pr-comments) | Pending; structural checks only |
 | [modernize](skills/external/modernize/SKILL.md) | Assess and rebase older pull requests. | External, Theo Browne / t3dotgg | [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af/skills/modernize) | Pending; structural checks only |
 | [send-it](skills/external/send-it/SKILL.md) | Prepare a reviewed PR for the user to merge. | External, Theo Browne / t3dotgg | [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af/skills/full-stop) | Pending; structural checks only |
-| [sol-loop](skills/external/sol-loop/SKILL.md) | Review changes iteratively with GPT Sol. | External, Theo Browne / t3dotgg | [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af/skills/sol-loop) | Pending; structural checks only |
+| [astra-loop](skills/external/astra-loop/SKILL.md) | Review changes iteratively with GPT Astra. | External, Theo Browne / t3dotgg | [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af/skills/sol-loop) | Pending; structural checks only |
 | [takeover](skills/external/takeover/SKILL.md) | Finish an existing PR while preserving credit. | External, Theo Browne / t3dotgg | [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/1085050f3baed1ac724caa4a8166145fb2ac88af/skills/takeover) | Pending; structural checks only |
 
 The architecture workflow also uses `grilling`. Its supporting skills, `codebase-design` and `domain-modeling`, are included above.
 
-The tstack workflows are installed together by the loop below. `full-send` uses `sol-loop`, `file-pr`, and `babysit-pr`; `send-it` uses `full-send` but never merges. `takeover` also uses `modernize` and `leaving-pr-comments`. Provider-specific review workflows require compatible subagent access.
+The tstack workflows are installed together by the loop below. `full-send` uses `astra-loop`, `file-pr`, and `babysit-pr`; `send-it` uses `full-send` but never merges. `takeover` also uses `modernize` and `leaving-pr-comments`. Provider-specific review workflows require compatible subagent access.
 
 ## Companion tools
 
