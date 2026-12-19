@@ -45,7 +45,7 @@ missing or pre-failing checks in the brief.
 
 ## 2. Start Astra
 
-In T3, call `orchestrator_capabilities`. Use GPT-6.2 Astra (`gpt-6.2-astra`)
+In T3, call `orchestrator_capabilities`. Use GPT-6.3 Astra (`gpt-6.3-astra`)
 on `reasoningEffort: "high"` and `serviceTier: "default"` (standard speed, not
 Fast) unless the user named another model or setting. Record provider, model,
 and effort. Use `delegate_task` every round (`role: "review"`,
